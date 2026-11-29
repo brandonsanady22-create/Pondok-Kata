@@ -1,0 +1,22 @@
+{
+  "title": "Sahabat & mitra Pondok Kata",
+  "intro": "Dukungan sahabat membantu peralatan rekam, perjalanan liputan, dan operasional redaksi di Biak Numfor.",
+  "packages": [
+    {
+      "title": "Sahabat Perintis",
+      "price": "Rp750.000–Rp1.000.000",
+      "text": "Pencantuman nama di halaman sahabat, satu ucapan hari besar, serta diskon iklan 25% selama enam bulan."
+    },
+    {
+      "title": "Mitra Bertumbuh",
+      "price": "Rp1.000.000–Rp2.000.000",
+      "text": "Penyebutan di dua episode podcast, tiga ucapan hari besar, satu artikel profil, dan diskon iklan 40% selama satu tahun."
+    },
+    {
+      "title": "Mitra Utama",
+      "price": "Di atas Rp3.000.000",
+      "text": "Penempatan logo pada video dan beranda, publikasi ucapan hari besar, kesempatan podcast di lokasi mitra, dan diskon iklan 50% selama satu tahun."
+    }
+  ],
+  "contactTitle": "Bicarakan kolaborasi"
+}

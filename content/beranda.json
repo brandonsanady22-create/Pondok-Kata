@@ -1,0 +1,17 @@
+{
+  "featuredId": "pesisir",
+  "podcastId": "perahu",
+  "editorialIds": [
+    "asal",
+    "bosnik",
+    "pondok"
+  ],
+  "featureLabel": "Sorotan utama",
+  "readLabel": "Baca pengantar",
+  "podcastLabel": "◉   Podcast · Obrolan Terbuka",
+  "editorialTitle": "Pilihan Redaksi",
+  "latestTitle": "Konten Terbaru",
+  "inviteTitle": "Sahabat Pondok Kata",
+  "inviteText": "Ambil bagian dalam perjalanan media lokal dari Biak Numfor.",
+  "inviteButton": "Lihat ruang kolaborasi ↗"
+}
