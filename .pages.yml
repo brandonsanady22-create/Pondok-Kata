@@ -1,0 +1,329 @@
+# Pondok Kata — konfigurasi Pages CMS
+media:
+  input: img
+  output: /img
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  - gif
+  - avif
+  rename: safe
+content:
+- name: berita
+  label: Kabar Biak
+  type: file
+  path: content/berita.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: ID / alamat artikel
+    type: string
+    required: true
+    pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    description: 'Unik di semua rubrik. Huruf kecil, angka dan tanda hubung. Contoh: kabar-biak-001. Jangan ubah ID artikel lama.'
+  - name: title
+    label: Judul
+    type: string
+    required: true
+  - name: desc
+    label: Ringkasan
+    type: text
+    required: true
+  - name: img
+    label: Foto utama
+    type: image
+    required: true
+  - name: body
+    label: Isi artikel
+    type: text
+    required: true
+    description: Tulis teks biasa. Pisahkan paragraf dengan baris baru.
+  - name: meta
+    label: Label artikel
+    type: string
+    description: 'Contoh: Berita, Opini, Materi percontohan. Kosongkan untuk nama rubrik.'
+  - name: author
+    label: Nama penulis
+    type: string
+  - name: date
+    label: Tanggal terbit
+    type: string
+    description: Format YYYY-MM-DD, contoh 2026-11-30. Opsional.
+  - name: caption
+    label: Keterangan / kredit foto
+    type: text
+- name: podcast
+  label: Obrolan Terbuka / Podcast
+  type: file
+  path: content/podcast.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: ID / alamat artikel
+    type: string
+    required: true
+    pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    description: 'Unik di semua rubrik. Huruf kecil, angka dan tanda hubung. Contoh: kabar-biak-001. Jangan ubah ID artikel lama.'
+  - name: title
+    label: Judul
+    type: string
+    required: true
+  - name: desc
+    label: Ringkasan
+    type: text
+    required: true
+  - name: img
+    label: Foto utama
+    type: image
+    required: true
+  - name: body
+    label: Isi artikel
+    type: text
+    required: true
+    description: Tulis teks biasa. Pisahkan paragraf dengan baris baru.
+  - name: meta
+    label: Label artikel
+    type: string
+    description: 'Contoh: Berita, Opini, Materi percontohan. Kosongkan untuk nama rubrik.'
+  - name: author
+    label: Nama penulis
+    type: string
+  - name: date
+    label: Tanggal terbit
+    type: string
+    description: Format YYYY-MM-DD, contoh 2026-11-30. Opsional.
+  - name: caption
+    label: Keterangan / kredit foto
+    type: text
+  - name: episode
+    label: Keterangan episode
+    type: string
+  - name: audio
+    label: Alamat audio MP3
+    type: string
+    description: 'Demo asli: suasana.mp3. Untuk episode baru gunakan URL HTTPS file audio langsung; kosongkan jika tidak ada.'
+  - name: duration
+    label: Durasi audio dalam detik
+    type: number
+    description: Opsional; pemutar membaca durasi aktual setelah audio dimuat.
+  - name: link
+    label: Tautan episode (YouTube / Spotify)
+    type: string
+    description: URL HTTPS halaman episode.
+- name: tutur
+  label: Old People Said
+  type: file
+  path: content/tutur.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: ID / alamat artikel
+    type: string
+    required: true
+    pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    description: 'Unik di semua rubrik. Huruf kecil, angka dan tanda hubung. Contoh: kabar-biak-001. Jangan ubah ID artikel lama.'
+  - name: title
+    label: Judul
+    type: string
+    required: true
+  - name: desc
+    label: Ringkasan
+    type: text
+    required: true
+  - name: img
+    label: Foto utama
+    type: image
+    required: true
+  - name: body
+    label: Isi artikel
+    type: text
+    required: true
+    description: Tulis teks biasa. Pisahkan paragraf dengan baris baru.
+  - name: meta
+    label: Label artikel
+    type: string
+    description: 'Contoh: Berita, Opini, Materi percontohan. Kosongkan untuk nama rubrik.'
+  - name: author
+    label: Nama penulis
+    type: string
+  - name: date
+    label: Tanggal terbit
+    type: string
+    description: Format YYYY-MM-DD, contoh 2026-11-30. Opsional.
+  - name: caption
+    label: Keterangan / kredit foto
+    type: text
+  - name: quote
+    label: Petuah / kutipan
+    type: text
+  - name: poster
+    label: Poster petuah
+    type: image
+  - name: note
+    label: Catatan tambahan
+    type: text
+- name: jejak
+  label: Jejak Tempat
+  type: file
+  path: content/jejak.json
+  format: json
+  list: true
+  fields:
+  - name: id
+    label: ID / alamat artikel
+    type: string
+    required: true
+    pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+    description: 'Unik di semua rubrik. Huruf kecil, angka dan tanda hubung. Contoh: kabar-biak-001. Jangan ubah ID artikel lama.'
+  - name: title
+    label: Judul
+    type: string
+    required: true
+  - name: desc
+    label: Ringkasan
+    type: text
+    required: true
+  - name: img
+    label: Foto utama
+    type: image
+    required: true
+  - name: body
+    label: Isi artikel
+    type: text
+    required: true
+    description: Tulis teks biasa. Pisahkan paragraf dengan baris baru.
+  - name: meta
+    label: Label artikel
+    type: string
+    description: 'Contoh: Berita, Opini, Materi percontohan. Kosongkan untuk nama rubrik.'
+  - name: author
+    label: Nama penulis
+    type: string
+  - name: date
+    label: Tanggal terbit
+    type: string
+    description: Format YYYY-MM-DD, contoh 2026-11-30. Opsional.
+  - name: caption
+    label: Keterangan / kredit foto
+    type: text
+- name: beranda
+  label: Pengaturan Beranda
+  type: file
+  path: content/beranda.json
+  format: json
+  fields:
+  - name: featuredId
+    label: ID sorotan utama
+    type: string
+    description: ID artikel dari salah satu rubrik.
+  - name: podcastId
+    label: ID podcast sorotan
+    type: string
+  - name: editorialIds
+    label: ID pilihan redaksi
+    type: string
+    list: true
+    description: Urutan kartu di beranda. Isi dengan ID artikel, bukan judul.
+  - name: featureLabel
+    label: Label sorotan
+    type: string
+  - name: readLabel
+    label: Teks tombol baca
+    type: string
+  - name: podcastLabel
+    label: Label panel podcast
+    type: string
+  - name: editorialTitle
+    label: Judul pilihan redaksi
+    type: string
+  - name: latestTitle
+    label: Judul konten terbaru
+    type: string
+  - name: inviteTitle
+    label: Judul kolaborasi
+    type: string
+  - name: inviteText
+    label: Teks kolaborasi
+    type: text
+  - name: inviteButton
+    label: Teks tombol kolaborasi
+    type: string
+- name: redaksi
+  label: Tentang Redaksi & Kontak
+  type: file
+  path: content/redaksi.json
+  format: json
+  fields:
+  - name: title
+    label: Judul halaman
+    type: string
+  - name: intro
+    label: Pengantar
+    type: text
+  - name: sections
+    label: Bagian profil
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Judul
+      type: string
+    - name: text
+      label: Isi
+      type: text
+  - name: contactTitle
+    label: Judul kontak
+    type: string
+  - name: email
+    label: Email redaksi
+    type: string
+  - name: whatsapp
+    label: Nomor WhatsApp
+    type: string
+    description: Kode negara dan nomor tanpa + atau spasi.
+  - name: location
+    label: Alamat singkat footer
+    type: string
+  - name: dateline
+    label: Lokasi di atas halaman
+    type: string
+  - name: tagline
+    label: Slogan media
+    type: string
+  - name: description
+    label: Deskripsi website
+    type: text
+- name: mitra
+  label: Sahabat & Mitra
+  type: file
+  path: content/mitra.json
+  format: json
+  fields:
+  - name: title
+    label: Judul halaman
+    type: string
+  - name: intro
+    label: Pengantar
+    type: text
+  - name: packages
+    label: Paket kemitraan
+    type: object
+    list: true
+    fields:
+    - name: title
+      label: Nama paket
+      type: string
+    - name: price
+      label: Nilai dukungan
+      type: string
+    - name: text
+      label: Manfaat mitra
+      type: text
+  - name: contactTitle
+    label: Judul kontak
+    type: string
