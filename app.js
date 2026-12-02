@@ -1,6 +1,6 @@
 /* Pondok Kata: kode tampilan. Edit konten melalui Pages CMS, bukan file ini. */
 'use strict';
-const navItems=[['beranda','Beranda'],['kabar','Kabar Biak'],['obrolan','Obrolan Terbuka'],['tutur','Old People Said'],['jejak','Jejak Tempat']];
+const navItems=[['beranda','Beranda'],['kabar','Kabar Kita'],['obrolan','Cerita di Bawah Angin'],['tutur','Kata Orang Tua'],['jejak','Sudut Kata']];
 const files={kabar:'berita',obrolan:'podcast',tutur:'tutur',jejak:'jejak'};
 const reserved=new Set([...navItems.map(n=>n[0]),'sahabat','redaksi','__proto__','constructor','prototype']);
 let stories=[], homeData={}, redaksi={}, mitra={};
@@ -28,9 +28,9 @@ const sorted=items=>items.slice().sort((a,b)=>(dateLabel(b)||'').localeCompare(d
 const section=(title,items)=>'<section class="section"><div class="secHead"><h2>'+text(title)+'</h2></div>'+(items.length?'<div class="cards">'+items.map(card).join('')+'</div>':'<p class="note">Belum ada konten dalam rubrik ini.</p>')+'</section>';
 const durationLabel=seconds=>{const n=Math.max(0,Math.ceil(Number(seconds)||0));return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')};
 function podcastPanel(s){
-  if(!s)return '<aside class="pod"><span class="eyebrow">'+text(homeData.podcastLabel||'Podcast · Obrolan Terbuka')+'</span><h2>Obrolan Terbuka</h2><small>Belum ada episode.</small></aside>';
+  if(!s)return '<aside class="pod"><span class="eyebrow">'+text(homeData.podcastLabel||'Podcast · Cerita di Bawah Angin')+'</span><h2>Cerita di Bawah Angin</h2><small>Belum ada episode.</small></aside>';
   const audio=audioPath(s.audio),link=httpsUrl(s.link);
-  return '<aside class="pod"><span class="eyebrow">'+text(homeData.podcastLabel||'Podcast · Obrolan Terbuka')+'</span>'+pic(s)+'<h2><a href="'+route(s.id)+'">'+text(s.title)+'</a></h2><small>'+text(s.episode||s.desc)+'</small>'+(audio?'<div class="player"><button id="play" aria-label="Putar audio">▶</button><div class="wave" aria-hidden="true">'+wave+'</div><time>'+durationLabel(s.duration)+'</time></div><audio id="sound" data-duration="'+esc(Number(s.duration)||0)+'" preload="none" src="'+esc(audio)+'"></audio>':link?'<a class="action" target="_blank" rel="noopener noreferrer" href="'+esc(link)+'">Buka episode ↗</a>':'')+'</aside>';
+  return '<aside class="pod"><span class="eyebrow">'+text(homeData.podcastLabel||'Podcast · Cerita di Bawah Angin')+'</span>'+pic(s)+'<h2><a href="'+route(s.id)+'">'+text(s.title)+'</a></h2><small>'+text(s.episode||s.desc)+'</small>'+(audio?'<div class="player"><button id="play" aria-label="Putar audio">▶</button><div class="wave" aria-hidden="true">'+wave+'</div><time>'+durationLabel(s.duration)+'</time></div><audio id="sound" data-duration="'+esc(Number(s.duration)||0)+'" preload="none" src="'+esc(audio)+'"></audio>':link?'<a class="action" target="_blank" rel="noopener noreferrer" href="'+esc(link)+'">Buka episode ↗</a>':'')+'</aside>';
 }
 function home(){
   const feature=byId(homeData.featuredId)||sorted(stories.filter(s=>s.cat==='kabar'))[0]||sorted(stories)[0];
