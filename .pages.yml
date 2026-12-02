@@ -12,7 +12,7 @@ media:
   rename: safe
 content:
 - name: berita
-  label: Kabar Biak
+  label: Kabar Kita
   type: file
   path: content/berita.json
   format: json
@@ -56,7 +56,7 @@ content:
     label: Keterangan / kredit foto
     type: text
 - name: podcast
-  label: Obrolan Terbuka / Podcast
+  label: Cerita di Bawah Angin / Podcast
   type: file
   path: content/podcast.json
   format: json
@@ -115,7 +115,7 @@ content:
     type: string
     description: URL HTTPS halaman episode.
 - name: tutur
-  label: Old People Said
+  label: Kata Orang Tua
   type: file
   path: content/tutur.json
   format: json
@@ -168,7 +168,7 @@ content:
     label: Catatan tambahan
     type: text
 - name: jejak
-  label: Jejak Tempat
+  label: Sudut Kata
   type: file
   path: content/jejak.json
   format: json
