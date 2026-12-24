@@ -1,0 +1,9 @@
+---
+deployment:
+  tasks:
+    - |
+      set -e
+      DEPLOYPATH="$HOME/public_html/pondok-kata-preview"
+      /bin/mkdir "$DEPLOYPATH"
+      /bin/cp index.html app.js style.css suasana.mp3 "$DEPLOYPATH/"
+      /bin/cp -R img content "$DEPLOYPATH/"
